@@ -41,3 +41,13 @@ function filtrarDisponibles(productos) {
         return producto.precio < 100;
     });
 }
+
+function ordenarPorPrecio(productos) {
+    return productos.slice().sort(function (a, b) {
+        return a.precio - b.precio;
+    });
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+    pintarCatalogo(ordenarPorPrecio(filtrarDisponibles(PRODUCTOS)));
+});
