@@ -98,3 +98,21 @@ body {
 .contenido p {
     line-height: 1.6;
 }
+
+/* --- Estilos del carrito --- */
+.carrito {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.carrito th,
+.carrito td {
+    padding: 0.6rem;
+    text-align: left;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.total {
+    margin-top: 1.5rem;
+    font-size: 1.1rem;
+}
