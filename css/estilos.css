@@ -86,3 +86,15 @@ body {
     text-align: center;
     font-size: 0.85rem;
 }
+
+/* --- Mejoras de legibilidad --- */
+.cabecera {
+    position: sticky;
+    top: 0;
+    background-color: var(--color-fondo);
+    z-index: 10;
+}
+
+.contenido p {
+    line-height: 1.6;
+}
