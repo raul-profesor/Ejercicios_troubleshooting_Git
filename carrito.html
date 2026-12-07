@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - MiTienda</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="cabecera">
+        <h1>MiTienda</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="carrito.html">Carrito</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <h2>Carrito</h2>
+
+        <table class="carrito">
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Cantidad</th>
+                </tr>
+            </thead>
+            <tbody id="lineas-carrito">
+                <!-- Las lineas se cargan desde js/app.js -->
+            </tbody>
+        </table>
+
+        <p class="total">Total: <strong id="total-carrito">0,00 EUR</strong></p>
+    </main>
+
+    <footer class="pie">
+        <p>MiTienda &mdash; Practicas de Despliegue</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
