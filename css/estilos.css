@@ -1,0 +1,88 @@
+:root {
+    --color-texto: #222;
+    --color-fondo: #ffffff;
+    --color-acento: #2a6f4f;
+    --color-borde: #e2e2e2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+}
+
+.cabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.cabecera h1 {
+    margin: 0;
+    font-size: 1.4rem;
+    color: var(--color-acento);
+}
+
+.cabecera nav a {
+    margin-left: 1rem;
+    text-decoration: none;
+    color: var(--color-texto);
+}
+
+.cabecera nav a:hover {
+    color: var(--color-acento);
+}
+
+.contenido {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.destacado {
+    background-color: #f4f7f5;
+    border-radius: 6px;
+    padding: 1rem 1.25rem;
+}
+
+.destacado h2 {
+    margin-top: 0;
+    font-size: 1.1rem;
+}
+
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.producto {
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    padding: 1rem;
+}
+
+.producto h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+}
+
+.producto .precio {
+    font-weight: 600;
+    color: var(--color-acento);
+}
+
+.pie {
+    border-top: 1px solid var(--color-borde);
+    padding: 1.5rem 2rem;
+    text-align: center;
+    font-size: 0.85rem;
+}
