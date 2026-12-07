@@ -116,3 +116,9 @@ body {
     margin-top: 1.5rem;
     font-size: 1.1rem;
 }
+
+/* --- Ajustes de contraste del logotipo --- */
+.cabecera h1 {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
